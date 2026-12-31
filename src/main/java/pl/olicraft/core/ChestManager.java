@@ -53,7 +53,7 @@ public final class ChestManager implements Listener {
     public ItemStack createKey(Tier tier, int amount) {
         ItemStack item=new ItemStack(Material.TRIPWIRE_HOOK, Math.max(1,Math.min(64,amount)));
         ItemMeta meta=item.getItemMeta();
-        meta.setDisplayName(tier.color+ChatColor.BOLD+"Klucz: "+tier.display);
+        meta.setDisplayName(tier.color+ChatColor.GREEN.toString() + ChatColor.BOLD
         meta.setLore(List.of(ChatColor.GRAY+"Otwiera skrzynkę "+tier.display+".",ChatColor.DARK_GRAY+"Unikalny klucz Olicraft"));
         meta.getPersistentDataContainer().set(keyType,PersistentDataType.STRING,tier.id);
         item.setItemMeta(meta);
